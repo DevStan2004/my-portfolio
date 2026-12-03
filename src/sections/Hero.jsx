@@ -103,7 +103,7 @@ const Hero = () => {
             <div className="hero-text">
               {/* "Shaping" and the sliding word share one row and one centre line */}
               <h1
-                className="text-5xl"
+                className="md:text-5xl text-3xl"
                 style={{
                   display: 'flex',
                   flexDirection: 'row',
@@ -134,8 +134,8 @@ const Hero = () => {
                   </span>
                 </span>
               </h1>
-              <h1 className="animate-text text-5xl">into Real Projects</h1>
-              <h1 className="animate-text text-5xl">that Deliver Results</h1>
+              <h1 className="animate-text text-3xl md:text-5xl">into Real Projects</h1>
+              <h1 className="animate-text text-3xl md:text-5xl">that Deliver Results</h1>
             </div>
             <p className="text-white-50 md:text-xl relative z-10 pointer-events-none">
               Hi, I'm Stanley, a Frontend Developer with 2 years experience of hands on building
