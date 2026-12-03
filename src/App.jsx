@@ -7,11 +7,13 @@ import ExperienceSection from './sections/ExperienceSection'
 import TechStack from './sections/TechStack'
 import Contact from './components/Contact'
 import Footer from './components/Footer'
+import SmoothScroll from './components/SmoothScroll'
 
 const App = () => {
   return (
     <>
       <NavBar />
+      <SmoothScroll />
       <Hero />
       <ShowcaseSection />
       <FeatureCards />
