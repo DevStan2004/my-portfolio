@@ -18,14 +18,14 @@ export function OfficeComputer(props) {
     actions["Typing"].reset().play()
   })
 
-  const picture = '/images/personalized.jpg';
+  const picture = '/me.png';
   const imageTexture = useTexture(picture, (texture) => {
     // 1. Stop Tiling: Set wrapping mode to prevent repetition
     texture.wrapS = texture.wrapT = THREE.ClampToEdgeWrapping;
 
     texture.center.set(0.5, 0.5); 
-    texture.repeat.set(2, 2)
-    texture.offset.set(0.3, 0.2)
+    texture.repeat.set(4, 3)
+    texture.offset.set(0.5, -0.1)
     
     // 2. Fix Orientation: Rotate the texture map by 90 degrees (π/2)
     texture.rotation = Math.PI / 2; 
